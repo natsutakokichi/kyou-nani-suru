@@ -3,8 +3,8 @@ import "./globals.css";
 import Navigation from "@/components/Navigation";
 
 export const metadata: Metadata = {
-  title: "ママルーレット",
-  description: "今日の献立とお掃除、ルーレットにおまかせ！",
+  title: "今日なにする？",
+  description: "献立とお掃除、ルーレットにおまかせ！",
 };
 
 export const viewport: Viewport = {

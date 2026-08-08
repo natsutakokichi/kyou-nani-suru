@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/mama-roulette",
+  basePath: "/kyou-nani-suru",
 };
 
 export default nextConfig;
